@@ -1,5 +1,5 @@
 
-name: Build BABOUR CITY S3 EXE
+name: babour_city_s3_launcher
 
 on:
   workflow_dispatch:
